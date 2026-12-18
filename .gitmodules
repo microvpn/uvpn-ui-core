@@ -1,0 +1,4 @@
+[submodule "subprojects/uvpn"]
+	path = subprojects/uvpn
+	url = https://github.com/microvpn/uvpn.git
+	branch = main
